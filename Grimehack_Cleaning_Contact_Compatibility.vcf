@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Grimehack Cleaning;;;
+FN:Grimehack Cleaning
+ORG:Grimehack Cleaning
+TITLE:Professional Cleaning Services
+TEL;TYPE=WORK,VOICE:+13068804417
+EMAIL;TYPE=INTERNET,WORK:grimehackcleaning@gmail.com
+ADR;TYPE=WORK:;;Regina;Saskatchewan;;Canada
+item1.URL;TYPE=pref:https://tally.so/r/q4eLX9
+item1.X-ABLabel:Book Online
+item2.URL:https://www.instagram.com/grimehackcleaning/
+item2.X-ABLabel:Instagram
+NOTE:Professional residential and commercial cleaning services in Regina and surrounding areas. Services include residential cleaning, commercial cleaning, move-in/move-out cleaning, Airbnb and short-term rental cleaning, pressure washing, and garbage bin cleaning.
+END:VCARD
